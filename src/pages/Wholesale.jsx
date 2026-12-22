@@ -92,9 +92,9 @@ const faqs = [
       'Yes. Super Q is sold across the Philippines and in many countries abroad, including the United States, Canada and Australia. Super Q Golden Bihon, Super Q Special Palabok and Super Q Pancit Canton are produced in export pack sizes with dedicated carton barcodes.',
   },
   {
-    question: 'Is Ngosiok Marketing HACCP-certified?',
+    question: 'Are your noodles HACCP and GMP certified?',
     answer:
-      'Yes. Ngosiok Marketing is HACCP-certified, and Super Q noodles are produced in a controlled environment that minimises foreign matter from human handling and sun drying.',
+      'Our bihon and palabok production is certified for HACCP and Good Manufacturing Practice (GMP) by TÜV SÜD, valid until August 22, 2028. These certificates cover our cornstarch-based noodles, not our wheat-based noodles. Ask our sales team if you need a copy.',
   },
   {
     question: 'Are Super Q products halal?',

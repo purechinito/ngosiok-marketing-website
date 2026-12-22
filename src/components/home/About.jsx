@@ -226,17 +226,22 @@ export const About = () => {
               Our Certifications
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              <div className="inline-flex items-center gap-3 bg-white text-gray-900 pl-2 pr-4 py-2 rounded-lg border border-gray-200 shadow-sm text-sm font-semibold">
-                <img
-                  src="/images/certifications/tuv-sud-haccp.png"
-                  alt="TÜV SÜD HACCP certification mark"
-                  width="56"
-                  height="56"
-                  loading="lazy"
-                  className="w-14 h-14 object-contain"
-                />
-                <span>HACCP Certified by TÜV SÜD</span>
-              </div>
+              {['HACCP', 'GMP'].map((name) => (
+                <div key={name} className="inline-flex items-center gap-3 bg-white text-gray-900 pl-2 pr-4 py-2 rounded-lg border border-gray-200 shadow-sm">
+                  <img
+                    src={`/images/certifications/tuv-sud-${name.toLowerCase()}.png`}
+                    alt={`TÜV SÜD ${name} certification mark`}
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    className="w-14 h-14 object-contain"
+                  />
+                  <span className="text-sm font-semibold leading-tight">
+                    {name} Certified
+                    <span className="block text-xs font-medium text-gray-500 mt-0.5">TÜV SÜD, bihon and palabok</span>
+                  </span>
+                </div>
+              ))}
               {[
                 'Halal (IDCP) on selected products',
                 'FDA Approved'

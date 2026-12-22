@@ -51,10 +51,14 @@ export const organizationNode = {
     '@type': 'QuantitativeValue',
     value: COMPANY_INFO.employees,
   },
-  hasCertification: {
+  hasCertification: ['HACCP', 'Good Manufacturing Practice (GMP)'].map((name) => ({
     '@type': 'Certification',
-    name: 'HACCP',
-  },
+    name,
+    description: 'Manufacture of bihon and palabok (cornstarch-based noodles)',
+    issuedBy: { '@type': 'Organization', name: 'TÜV SÜD PSB Philippines Inc.' },
+    validFrom: '2025-08-23',
+    expires: '2028-08-22',
+  })),
   knowsAbout: [
     'Bihon',
     'Cornstarch noodles',
