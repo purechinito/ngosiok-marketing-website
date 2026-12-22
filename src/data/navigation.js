@@ -1,4 +1,4 @@
-import { Home, Info, Package, Mail, Briefcase, ChefHat } from 'lucide-react';
+import { Home, Info, Package, Mail, ChefHat } from 'lucide-react';
 
 export const navigationItems = [
   {
@@ -24,12 +24,6 @@ export const navigationItems = [
     name: 'About',
     path: '/about',
     icon: Info,
-  },
-  {
-    id: 5,
-    name: 'Careers',
-    path: '/careers',
-    icon: Briefcase,
   },
   {
     id: 4,

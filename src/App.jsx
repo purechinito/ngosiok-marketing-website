@@ -7,7 +7,6 @@ import { About } from '@/pages/About';
 import { Products } from '@/pages/Products';
 import { ProductDetail } from '@/pages/ProductDetail';
 import { Contact } from '@/pages/Contact';
-import { Careers } from '@/pages/Careers';
 import { BihonGuide } from '@/pages/BihonGuide';
 import { Wholesale } from '@/pages/Wholesale';
 import { Recipes } from '@/pages/Recipes';
@@ -28,7 +27,6 @@ function App() {
           <Route path="/products" element={<Products />} />
           <Route path="/products/:slug" element={<ProductDetail />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/careers" element={<Careers />} />
           <Route path="/bihon-guide" element={<BihonGuide />} />
           <Route path="/wholesale" element={<Wholesale />} />
           <Route path="/recipes" element={<Recipes />} />

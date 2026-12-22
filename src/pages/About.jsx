@@ -1,11 +1,10 @@
 import { Seo } from '@/components/common/Seo';
 import { Section } from '@/components/common/Section';
 import { Card, CardHeader, CardBody } from '@/components/common/Card';
-import { History, Target, Award, Users, Globe, Zap, Heart } from 'lucide-react';
+import { History, Target, Award, Users, Globe, Zap } from 'lucide-react';
 import { SEO_CONFIG } from '@/utils/constants';
 import { motion } from 'framer-motion';
 import { fadeUpVariants, defaultViewport } from '@/utils/animations';
-import { WorldMap } from '@/components/common/WorldMap';
 import { organizationNode } from '@/utils/schema';
 
 export const About = () => {
@@ -66,22 +65,17 @@ export const About = () => {
     {
       icon: Zap,
       title: "Innovation & Automation",
-      description: "We implemented automated processes to eliminate foreign matter exposure and improve production efficiency."
+      description: "We automate our production processes to empower production quality."
     },
     {
       icon: Award,
-      title: "Quality Standards",
-      description: "We revolutionized consumer tastes with our quality bihon, differing from traditional ones in taste, color, and texture."
+      title: "Constant Improvement",
+      description: "Bihon is already loved around the world. We keep improving ours in taste, color, and texture."
     },
     {
       icon: Globe,
       title: "Global Distribution",
       description: "Starting from Cebu, our distribution network now spans the entire Philippines and reaches international markets."
-    },
-    {
-      icon: Heart,
-      title: "Customer Focus",
-      description: "Our channels are always open to feedback, ensuring we continuously provide the quality our products are known for."
     }
   ];
 
@@ -159,7 +153,7 @@ export const About = () => {
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <p>
-                  Those hard years still shape how we work. Making noodles by hand taught us to care about every strand. Starting over taught us to never stop improving. When Lucio passed away in 1973, his family carried on his work, always finding better and cleaner ways to make noodles. That is the quality you taste in <strong>Super Q</strong> today, and it is how we earned the trust of Filipino families: one meal at a time, for more than 80 years.
+                  Those hard years still shape how we work. Making noodles by hand taught us to care about the quality of each product. Starting over taught us to never stop improving. When Lucio passed away in 1973, his family carried on his work, always finding better and cleaner ways to make noodles. That is the quality you taste in <strong>Super Q</strong> today, and it is how we earned the trust of Filipino families: one meal at a time, for more than 80 years.
                 </p>
               </motion.div>
 
@@ -268,7 +262,7 @@ export const About = () => {
 
 
 
-        {/* GLOBAL REACH MAP SECTION */}
+        {/* GLOBAL REACH SECTION */}
         <Section className="relative py-24 overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center bg-no-repeat bg-fixed z-0"
@@ -276,22 +270,15 @@ export const About = () => {
           ></div>
           <div className="absolute inset-0 bg-primary-900/90 z-0"></div>
 
-          <div
-            className="absolute inset-0 bg-cover bg-center bg-no-repeat bg-fixed z-0 mix-blend-overlay"
-            style={{ backgroundImage: 'url(/world-map.svg)', opacity: 0.15, backgroundSize: 'contain' }}
-          ></div>
-
           <div className="relative z-10 max-w-7xl mx-auto px-4">
-            <div className="text-center mb-16">
-              <span className="text-secondary-400 font-bold tracking-wider uppercase text-sm mb-2 block">Our Reach</span>
-              <h2 className="text-4xl md:text-5xl font-bold font-heading text-white mb-6">Nationwide Presence, Global Appeal</h2>
+            <div className="text-center">
+              <span className="text-secondary-300 font-bold tracking-wider uppercase text-sm mb-2 block">Our Reach</span>
+              <h2 className="text-4xl md:text-5xl font-bold font-heading text-white mb-6">Made in Cebu, Found Around the World</h2>
               <div className="w-24 h-1 bg-gradient-to-r from-secondary-400 to-primary-500 mx-auto rounded-full mb-8"></div>
               <p className="text-lg text-white/90 max-w-3xl mx-auto">
-                From our strategic hub in Cebu, our distribution network spans the entire Philippines and extends to key international markets across the globe.
+                You can find our noodles in wet markets and grocery stores across the Philippines, and in Filipino groceries in many countries abroad, including the United States, Canada and Australia.
               </p>
             </div>
-
-            <WorldMap />
 
           </div>
         </Section>
@@ -301,12 +288,12 @@ export const About = () => {
           <div className="text-center max-w-3xl mx-auto px-4 mb-16">
             <h2 className="text-4xl font-bold font-heading text-gray-900 mb-6">Our Commitment</h2>
             <p className="text-xl text-gray-600">
-              We are totally committed to product quality and customer satisfaction.
+              We are committed to product quality and constant improvement.
             </p>
           </div>
 
           <div className="max-w-6xl mx-auto px-4">
-            <div className="grid md:grid-cols-2 gap-12">
+            <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
               {commitments.map((item, index) => (
                 <motion.div
                   key={index}

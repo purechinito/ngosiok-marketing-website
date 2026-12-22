@@ -124,11 +124,14 @@ instant noodles but is **not fried**.
 
 ## Company commitments (verified positioning)
 
-- Automated processes that eliminate foreign-matter exposure.
-- Quality standards that changed consumer expectations for bihon in taste,
-  colour, and texture.
+- Automated production processes that support production quality.
+- Constant improvement in taste, colour and texture. Do not say the company
+  "revolutionized" bihon (owner, 2026-12-22).
 - Distribution from Cebu across the Philippines and into international markets.
-- Open feedback channels.
+
+Removed by the owner on 2026-12-22: the "Customer Focus" / open feedback
+commitment, and the world map of hub cities, which could not be verified. Do not
+publish city lists, hub counts or shipping routes.
 
 Source: `src/pages/About.jsx`.
 
