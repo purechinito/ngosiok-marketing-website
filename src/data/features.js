@@ -15,7 +15,7 @@ export const features = [
     title: "Nationwide Distribution",
     description:
       "From Cebu, our noodles reach wet markets and grocery stores across the Philippines, in Luzon, Visayas and Mindanao.",
-    image: "/images/features/nationwide-distribution.jpeg",
+    image: "/images/features/super-q-delivery-truck.jpg",
   },
   {
     id: 3,
