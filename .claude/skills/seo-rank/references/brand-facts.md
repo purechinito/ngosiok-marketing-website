@@ -235,8 +235,8 @@ give another product rich results, get its SRP confirmed and add `srp`.
   bihon/palabok (cornstarch-based noodles) only**. Both valid 2025-08-23 to
   **2028-08-22**. HACCP no. 100 01 0059 TPH; GMP no. 08/3000 220. Never extend
   either claim to pancit canton, misua or the whole company. Say "GMP", not
-  "cGMP". Citifood's relationship to Ngosiok Marketing: ask the owner before
-  naming it on the site. This replaces the HACCP and GMP notes below.
+  "cGMP". Citifood Industries is the family's own factory company
+  ("Citifood is ours", owner, 2026-12-22), so the site may name it. This replaces the HACCP and GMP notes below.
 - **HACCP (older note): confirmed.** "We are HACCP certified." Published as "Ngosiok Marketing
   is HACCP-certified" (wholesale FAQ, buyer's guide, Organization
   `hasCertification`, llms.txt). On 2026-12-22 the owner asked to show TÜV on the

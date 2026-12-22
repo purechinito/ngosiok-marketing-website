@@ -94,7 +94,7 @@ const faqs = [
   {
     question: 'Are your noodles HACCP and GMP certified?',
     answer:
-      'Our bihon and palabok production is certified for HACCP and Good Manufacturing Practice (GMP) by TÜV SÜD, valid until August 22, 2028. These certificates cover our cornstarch-based noodles, not our wheat-based noodles. Ask our sales team if you need a copy.',
+      'Our bihon and palabok production is certified for HACCP and Good Manufacturing Practice (GMP) by TÜV SÜD, valid until August 22, 2028. The certificates are in the name of Citifood Industries, our own factory in Talisay City, Cebu. They cover our cornstarch-based noodles, not our wheat-based noodles. Ask our sales team if you need a copy.',
   },
   {
     question: 'Are Super Q products halal?',

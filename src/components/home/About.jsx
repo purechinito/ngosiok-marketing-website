@@ -252,6 +252,9 @@ export const About = () => {
                 </div>
               ))}
             </div>
+            <p className="text-sm text-gray-500 mt-3">
+              Our bihon and palabok are made at our own factory, Citifood Industries, in Talisay City, Cebu.
+            </p>
           </motion.div>
 
           <motion.div
