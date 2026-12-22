@@ -164,9 +164,9 @@ export const About = () => {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-6 leading-tight text-gray-900"
           >
-            Always Making<br />
+            Always<br />
             <span className="text-primary-600">
-              Better Noodles
+              Enhancing Quality
             </span>
           </motion.h2>
 
@@ -178,7 +178,7 @@ export const About = () => {
             viewport={{ once: true }}
             className="text-lg text-gray-700 mb-6 leading-relaxed font-medium"
           >
-            We have been making noodles in Cebu since 1945, and we are still learning how to make them better.
+            We have been making noodles in Cebu since 1945, and we are always enhancing their quality.
             We automate our production and make our bihon in a controlled environment instead of drying it
             under the sun, so every pack is as clean and consistent as we can make it.
           </motion.p>
