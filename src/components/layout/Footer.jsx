@@ -25,11 +25,11 @@ export const Footer = () => {
           {/* Company Info */}
           <motion.div variants={fadeUpVariants} custom={0}>
             <div className="flex items-center space-x-3 mb-4">
-              <div className="w-12 h-12 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-xl flex items-center justify-center shadow-lg">
+              <div className="w-12 h-12 flex items-center justify-center">
                 <img
-                  src="/logo.jpg"
+                  src="/logo.png"
                   alt={COMPANY_INFO.name}
-                  className="w-full h-full object-contain rounded-xl"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div>
