@@ -74,7 +74,7 @@ All titles and descriptions are now written as compelling "search ads":
 ```
 User-agent: *
 Allow: /
-Sitemap: https://www.superq.ph/sitemap.xml
+Sitemap: https://www.ngosiokmarketing.com/sitemap.xml
 ```
 
 **Purpose:**
@@ -105,8 +105,8 @@ XML sitemap with all pages, including:
 <Seo
   title="Page Title"
   description="Compelling description with CTA"
-  canonical="https://www.superq.ph/page"
-  ogImage="https://www.superq.ph/og-image.jpg"
+  canonical="https://www.ngosiokmarketing.com/page"
+  ogImage="https://www.ngosiokmarketing.com/og-image.jpg"
   schema={schemaObject}  // NEW: JSON-LD structured data
   type="website"
   noindex={false}
@@ -185,7 +185,7 @@ Test how your pages look when shared:
 If you add new routes (e.g., `/blog`), update `public/sitemap.xml`:
 ```xml
 <url>
-  <loc>https://www.superq.ph/new-page</loc>
+  <loc>https://www.ngosiokmarketing.com/new-page</loc>
   <lastmod>2025-XX-XX</lastmod>
   <changefreq>weekly</changefreq>
   <priority>0.8</priority>

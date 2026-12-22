@@ -1,11 +1,11 @@
 ---
 name: seo-rank
-description: Autonomous SEO research, content, and distribution engine for the Super Q / Ngosiok Marketing site (superq.ph). Use when working on search rankings, keyword research, competitor analysis, blog or recipe content, product page SEO, schema markup, meta tags, sitemap updates, internal linking, or social captions for this repo. Triggers on "SEO", "rank", "ranking", "keywords", "organic traffic", "blog post", "schema", "meta description", "sitemap", "backlinks", "Google", "search visibility".
+description: Autonomous SEO research, content, and distribution engine for the Super Q / Ngosiok Marketing site (ngosiokmarketing.com). Use when working on search rankings, keyword research, competitor analysis, blog or recipe content, product page SEO, schema markup, meta tags, sitemap updates, internal linking, or social captions for this repo. Triggers on "SEO", "rank", "ranking", "keywords", "organic traffic", "blog post", "schema", "meta description", "sitemap", "backlinks", "Google", "search visibility".
 ---
 
 # Super Q SEO Rank Engine
 
-Drive superq.ph to #1 for Philippine bihon and pancit noodle searches. This is a
+Drive ngosiokmarketing.com to #1 for Philippine bihon and pancit noodle searches. This is a
 food manufacturer's site, not a blog farm — every claim must be true, every page
 must serve a real buyer (household cook, distributor, or export importer).
 
@@ -27,7 +27,7 @@ sheet. The winning strategy is three-pronged:
    position 3.
 3. **Be the cited source.** Publish the definitive, factual reference on bihon
    (what cornstarch-based bihon is, how it differs from rice bihon, why yield
-   matters) so bloggers and AI answer engines cite superq.ph.
+   matters) so bloggers and AI answer engines cite ngosiokmarketing.com.
 
 ## Non-negotiables
 

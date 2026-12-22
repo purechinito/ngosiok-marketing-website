@@ -4,19 +4,19 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Homepage -->
 <url>
-<loc>https://www.superq.ph/</loc>
+<loc>https://www.ngosiokmarketing.com/</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 <image:image>
-<image:loc>https://www.superq.ph/logo.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/logo.png</image:loc>
 <image:title>Ngosiok Marketing Logo</image:title>
 </image:image>
 </url>
 
 <!-- About Page -->
 <url>
-<loc>https://www.superq.ph/about</loc>
+<loc>https://www.ngosiokmarketing.com/about</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -24,7 +24,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Products Page -->
 <url>
-<loc>https://www.superq.ph/products</loc>
+<loc>https://www.ngosiokmarketing.com/products</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
@@ -32,7 +32,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Contact Page -->
 <url>
-<loc>https://www.superq.ph/contact</loc>
+<loc>https://www.ngosiokmarketing.com/contact</loc>
 <lastmod>2025-11-14</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
@@ -40,19 +40,19 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Bihon Guide (content pillar) -->
 <url>
-<loc>https://www.superq.ph/bihon-guide</loc>
+<loc>https://www.ngosiokmarketing.com/bihon-guide</loc>
 <lastmod>2026-09-15</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/goldenbihon.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/goldenbihon.jpg</image:loc>
 <image:title>Super Q Golden Bihon pack with cooked bihon dish</image:title>
 </image:image>
 </url>
 
 <!-- Wholesale, distribution and private label (B2B) -->
 <url>
-<loc>https://www.superq.ph/wholesale</loc>
+<loc>https://www.ngosiokmarketing.com/wholesale</loc>
 <lastmod>2026-10-10</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
@@ -60,19 +60,19 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Buyer's guide: best bihon brand -->
 <url>
-<loc>https://www.superq.ph/best-bihon-brand-philippines</loc>
+<loc>https://www.ngosiokmarketing.com/best-bihon-brand-philippines</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/specialbihon.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/specialbihon.jpg</image:loc>
 <image:title>Golden Q Special Bihon pack with a plate of bihon</image:title>
 </image:image>
 </url>
 
 <!-- Where to buy + out-of-stock report -->
 <url>
-<loc>https://www.superq.ph/where-to-buy</loc>
+<loc>https://www.ngosiokmarketing.com/where-to-buy</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -80,7 +80,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Recipes hub -->
 <url>
-<loc>https://www.superq.ph/recipes</loc>
+<loc>https://www.ngosiokmarketing.com/recipes</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
@@ -88,115 +88,115 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Recipe: pancit-bihon-guisado -->
 <url>
-<loc>https://www.superq.ph/recipes/pancit-bihon-guisado</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/pancit-bihon-guisado</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/ngosiok%20(1).jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/ngosiok%20(1).jpg</image:loc>
 <image:title>Super Q Golden Bihon pack with a plate of pancit bihon</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: pancit-bilao -->
 <url>
-<loc>https://www.superq.ph/recipes/pancit-bilao</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/pancit-bilao</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/ngosiok%20(9).jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/ngosiok%20(9).jpg</image:loc>
 <image:title>Super Q Golden Bihon pack with a plate of pancit bihon for a party tray</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: seafood-pancit-bihon -->
 <url>
-<loc>https://www.superq.ph/recipes/seafood-pancit-bihon</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/seafood-pancit-bihon</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/goldenbihon.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/goldenbihon.jpg</image:loc>
 <image:title>Super Q Golden Bihon pack with a plate of seafood bihon</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: pancit-bam-i -->
 <url>
-<loc>https://www.superq.ph/recipes/pancit-bam-i</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/pancit-bam-i</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/superqpancit.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/superqpancit.jpg</image:loc>
 <image:title>Super Q Special Pancit Canton pack with a cooked pancit dish</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: pancit-palabok -->
 <url>
-<loc>https://www.superq.ph/recipes/pancit-palabok</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/pancit-palabok</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/specialpalabok.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/specialpalabok.jpg</image:loc>
 <image:title>Pancit palabok beside a pack of Super Q Special Palabok</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: pancit-canton-guisado -->
 <url>
-<loc>https://www.superq.ph/recipes/pancit-canton-guisado</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/pancit-canton-guisado</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/specialpancitcanton.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/specialpancitcanton.jpg</image:loc>
 <image:title>Super Q Special Pancit Canton packs with a plate of pancit canton</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: chicken-sotanghon-soup -->
 <url>
-<loc>https://www.superq.ph/recipes/chicken-sotanghon-soup</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/chicken-sotanghon-soup</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/sotanghon_vermicelli.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/sotanghon_vermicelli.jpg</image:loc>
 <image:title>Super Q Sotanghon packs with a bowl of chicken sotanghon soup</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: birthday-misua-soup -->
 <url>
-<loc>https://www.superq.ph/recipes/birthday-misua-soup</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/birthday-misua-soup</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/misua2.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/misua2.jpg</image:loc>
 <image:title>Super Q Misua packs with a bowl of misua soup with chicken and patola</image:title>
 </image:image>
 </url>
 
 <!-- Recipe: misua-with-sardines -->
 <url>
-<loc>https://www.superq.ph/recipes/misua-with-sardines</loc>
+<loc>https://www.ngosiokmarketing.com/recipes/misua-with-sardines</loc>
 <lastmod>2026-10-16</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 <image:image>
-<image:loc>https://www.superq.ph/images/products/newproducts/misua1.jpg</image:loc>
+<image:loc>https://www.ngosiokmarketing.com/images/products/newproducts/misua1.jpg</image:loc>
 <image:title>Super Q Misua packs with misua and sardines in tomato sauce</image:title>
 </image:image>
 </url>
 
 <!-- Product: super-q-golden-bihon -->
 <url>
-<loc>https://www.superq.ph/products/super-q-golden-bihon</loc>
+<loc>https://www.ngosiokmarketing.com/products/super-q-golden-bihon</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -204,7 +204,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: super-q-special-palabok -->
 <url>
-<loc>https://www.superq.ph/products/super-q-special-palabok</loc>
+<loc>https://www.ngosiokmarketing.com/products/super-q-special-palabok</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -212,7 +212,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: super-q-pancit-canton -->
 <url>
-<loc>https://www.superq.ph/products/super-q-pancit-canton</loc>
+<loc>https://www.ngosiokmarketing.com/products/super-q-pancit-canton</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -220,7 +220,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: super-q-sotanghon -->
 <url>
-<loc>https://www.superq.ph/products/super-q-sotanghon</loc>
+<loc>https://www.ngosiokmarketing.com/products/super-q-sotanghon</loc>
 <lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -228,7 +228,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: super-q-misua -->
 <url>
-<loc>https://www.superq.ph/products/super-q-misua</loc>
+<loc>https://www.ngosiokmarketing.com/products/super-q-misua</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -236,7 +236,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: q1-misua -->
 <url>
-<loc>https://www.superq.ph/products/q1-misua</loc>
+<loc>https://www.ngosiokmarketing.com/products/q1-misua</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -244,7 +244,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: first-choice-fresh-japanese-ramen -->
 <url>
-<loc>https://www.superq.ph/products/first-choice-fresh-japanese-ramen</loc>
+<loc>https://www.ngosiokmarketing.com/products/first-choice-fresh-japanese-ramen</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -252,7 +252,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: first-choice-flat-japanese-noodles -->
 <url>
-<loc>https://www.superq.ph/products/first-choice-flat-japanese-noodles</loc>
+<loc>https://www.ngosiokmarketing.com/products/first-choice-flat-japanese-noodles</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
@@ -260,7 +260,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
 <!-- Product: long-life-pancit-canton -->
 <url>
-<loc>https://www.superq.ph/products/long-life-pancit-canton</loc>
+<loc>https://www.ngosiokmarketing.com/products/long-life-pancit-canton</loc>
 <lastmod>2026-07-18</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>

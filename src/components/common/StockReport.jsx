@@ -16,7 +16,7 @@ const buildReport = (form) => {
   const location = [form.store, form.city, form.province].filter(Boolean).join(', ');
   const subject = `Stock report: ${form.product} not available at ${location}`;
   const lines = [
-    'Out-of-stock report from superq.ph',
+    'Out-of-stock report from ngosiokmarketing.com',
     '',
     `Product: ${form.product}`,
     `Store or market: ${form.store}`,

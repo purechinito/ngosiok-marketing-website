@@ -26,7 +26,7 @@ in `src/data/products.js`, it is unverified — ask before publishing it.**
 | Phone | +63 (32) 2613233 to 2613235 | `src/utils/constants.js` |
 | Fax | +63 (32) 2613577 to 2613578 | `src/utils/constants.js` |
 | Mobile | +63 917 322 3234 | `src/utils/constants.js` |
-| Site | https://www.superq.ph | `src/utils/constants.js` |
+| Site | https://www.ngosiokmarketing.com | `src/utils/constants.js` |
 
 ## The 1943 vs 1945 distinction — get this right
 
