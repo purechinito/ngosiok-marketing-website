@@ -53,7 +53,7 @@ export const SEO_CONFIG = {
   titleTemplate: "%s | Ngosiok Marketing",
     siteUrl: "https://www.superq.ph",
   defaultDescription:
-    "Taste 80+ years of quality. Ngosiok Marketing offers the best bihon and pancit canton for your family. Explore our premium Filipino noodles today!",
+    "Ngosiok Marketing has made bihon, pancit canton and other Filipino noodles in Cebu since 1945. See our noodles, recipes and where to buy them.",
     defaultOgImage: "https://www.superq.ph/og-default.jpg",
   twitterHandle: "@ngosiokmarketing",
   fbAppId: "",

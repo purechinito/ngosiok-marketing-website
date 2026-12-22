@@ -40,7 +40,7 @@ export const Footer = () => {
               </div>
             </div>
             <p className="text-sm text-gray-400 mb-6 leading-relaxed">
-              Transforming the noodle industry in the Philippines since {COMPANY_INFO.foundedYear}.
+              Making noodles in Cebu, and working to make them better, since {COMPANY_INFO.foundedYear}.
             </p>
             <div className="flex space-x-3">
               <a
@@ -110,7 +110,7 @@ export const Footer = () => {
               <li>
                 <Link to="/best-bihon-brand-philippines" className="text-sm hover:text-primary-400 transition-colors flex items-center group">
                   <span className="w-1.5 h-1.5 bg-primary-500 rounded-full mr-2 opacity-0 group-hover:opacity-100 transition-opacity"></span>
-                  Best Bihon Brand
+                  How to Choose Bihon
                 </Link>
               </li>
               <li>

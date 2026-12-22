@@ -412,10 +412,10 @@ export const BihonGuide = () => {
               <Link to="/products/super-q-golden-bihon" className="text-primary-600 font-semibold hover:underline">
                 Super Q Golden Bihon
               </Link>{' '}
-              is our cornstarch-based premium bihon, produced in a controlled environment
+              is our cornstarch-based bihon, produced in a controlled environment
               and sold locally and internationally. Comparing brands? See{' '}
               <Link to="/best-bihon-brand-philippines" className="text-primary-600 font-semibold hover:underline">
-                how to choose the best bihon
+                how to choose a good bihon
               </Link>
               , including how to weigh a pack yourself.
             </p>

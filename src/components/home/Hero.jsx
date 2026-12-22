@@ -78,14 +78,14 @@ export const Hero = () => {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </motion.button>
               </Link>
-              <Link to="/about">
+              <Link to="/wholesale">
                 <motion.button
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
                   transition={{ type: "spring", stiffness: 300, damping: 20 }}
                   className="flex items-center justify-center bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/20 text-white font-medium px-6 py-3 sm:px-8 sm:py-3.5 rounded-full text-sm sm:text-base transition-colors duration-300"
                 >
-                  Our Story
+                  Buy Wholesale
                 </motion.button>
               </Link>
             </motion.div>
@@ -104,7 +104,7 @@ export const Hero = () => {
               
               <TiltedCard
                 imageSrc="/KimCNgosiok.jpg"
-                altText="NGOSIOK MARKETING - 80+ Years of Excellence"
+                altText="NGOSIOK MARKETING - 80+ Years of Noodle Making"
                 captionText={
                   <div className="text-tertiary">
                     <div className="text-3xl md:text-4xl font-bold mb-2 drop-shadow-lg">
@@ -119,7 +119,7 @@ export const Hero = () => {
                       <span>+</span>
                     </div>
                     <div className="text-sm md:text-base font-medium drop-shadow-lg">
-                      Years of Excellence
+                      Years of Noodle Making
                     </div>
                   </div>
                 }

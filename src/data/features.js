@@ -4,9 +4,9 @@ export const features = [
   {
     id: 1,
     icon: Award,
-    title: "Quality Assured",
+    title: "Quality We Work On",
     description:
-      "Committed to product quality and customer satisfaction with rigorous quality control processes. Every batch undergoes strict testing to ensure we deliver only the finest noodles that meet international standards.",
+      "We care about the quality of each product. We keep improving how we make our noodles, so every pack you open is one we can be proud of.",
     image: "/images/features/quality-assured.jpg",
   },
   {
@@ -14,7 +14,7 @@ export const features = [
     icon: Truck,
     title: "Nationwide Distribution",
     description:
-      "Expanded distribution network covering all regions of the Philippines. From Luzon to Mindanao, we ensure fresh products reach your table with our efficient logistics and cold chain management.",
+      "From Cebu, our noodles reach wet markets and grocery stores across the Philippines, in Luzon, Visayas and Mindanao.",
     image: "/images/features/nationwide-distribution.jpeg",
   },
   {
@@ -22,7 +22,7 @@ export const features = [
     icon: Globe,
     title: "Global Reach",
     description:
-      "Exporting quality noodles to Asia, Europe, Middle East, and North America. Our products bring authentic Filipino taste to families worldwide, maintaining the same high standards across all markets.",
+      "Our noodles are sold in many countries abroad, including the United States, Canada and Australia, so Filipino families can cook a taste of home wherever they are.",
     image: "/images/superqprods.jpg",
   },
 ];

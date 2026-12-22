@@ -58,7 +58,7 @@ export const Products = () => {
             custom={1}
             className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading text-gray-900 mb-6"
           >
-            Premium Quality <span className="text-primary-600">Noodles</span>
+            Noodles We <span className="text-primary-600">Care About</span>
           </motion.h2>
           <motion.p
             variants={scaleVariants}
@@ -80,7 +80,7 @@ export const Products = () => {
                 className="flex-[0_0_85%] sm:flex-[0_0_50%] md:flex-[0_0_33.33%] lg:flex-[0_0_25%] xl:flex-[0_0_25%] pl-6 min-w-0"
               >
                 <Link
-                  to="/products"
+                  to={`/products/${product.slug}`}
                   className={classNames(
                     "group flex flex-col h-full relative rounded-2xl md:rounded-3xl p-3 md:p-4 transition-all duration-500 cursor-pointer border",
                     [1, 2, 4, 8, 9].includes(product.id)

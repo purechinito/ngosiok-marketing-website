@@ -1,5 +1,13 @@
 # Verified Brand Facts
 
+## Voice rule (owner, 2026-12-22)
+
+Never say or imply that we are the best, leading, premium, a pioneer, the
+benchmark or better than competitors. Say instead that we work to make a very
+good product and keep improving it. Facts a shopper can check, such as pack
+weight, are fine. The word "best" may appear only in a shopper's own question
+(the FAQ on the bihon buyer's guide), never as our answer.
+
 Single source of truth for anything published about Ngosiok Marketing or Super Q.
 Every fact here is traceable to the repo. **If a claim is not on this page and not
 in `src/data/products.js`, it is unverified — ask before publishing it.**
@@ -85,7 +93,6 @@ These are the defensible, repo-sourced claims — the raw material for content.
 - Cooks soft, smooth, and bouncy while retaining distinct bite.
 - Made via a **proprietary process** in a **controlled environment**, minimising
   foreign matter from human handling and sun drying.
-- Positioned as "the benchmark by which other bihon are compared to."
 - Sold locally and internationally; private label accepted at volume.
 
 **Super Q Special Palabok** — same cornstarch base as Golden Bihon, thicker

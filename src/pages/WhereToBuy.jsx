@@ -164,7 +164,7 @@ export const WhereToBuy = () => {
             <p className="text-lg text-gray-600 leading-relaxed mt-8">
               Choosing between brands?{' '}
               <Link to="/best-bihon-brand-philippines" className="text-primary-600 font-semibold hover:underline">
-                Here is how to pick the best bihon
+                Here is how to pick a good bihon
               </Link>
               , and how to check every claim yourself.
             </p>
