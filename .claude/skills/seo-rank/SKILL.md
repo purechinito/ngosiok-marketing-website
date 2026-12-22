@@ -82,7 +82,7 @@ JavaScript see full content. Consequences:
 **Entity and naming rules (AEO/GEO):**
 - Page titles end in `| Super Q` (the searched brand and the domain). The
   company name Ngosiok Marketing appears in titles where it helps (home, about,
-  contact, careers).
+  contact).
 - The organization is defined once in `src/utils/schema.js` (`organizationNode`,
   stable `@id`). Pages include that node and reference it with `orgRef` — never
   hand-write another Organization object. Keep `SEO_CONFIG.brandDescription`

@@ -244,7 +244,6 @@ each page its own social card, design 1200x630px images and re-point the
 - `og-about.jpg` - Factory or team photo
 - `og-products.jpg` - Product grid
 - `og-contact.jpg` - Cebu office exterior
-- `og-careers.jpg` - Team or workplace photo
 
 Do **not** reference these paths until the files actually exist in `public/` — a
 missing OG image produces a broken social preview card.
