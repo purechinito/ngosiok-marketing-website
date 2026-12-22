@@ -70,11 +70,11 @@ export const Header = () => {
                     layout
                     className="relative flex-shrink-0"
                   >
-                    <div className="absolute inset-0 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl blur-sm opacity-50 group-hover:opacity-75 transition-opacity"></div>
+                    <div className="absolute inset-0 bg-gradient-to-br from-secondary-400 to-secondary-500 rounded-xl blur-sm opacity-50 group-hover:opacity-75 transition-opacity"></div>
                     <motion.img
-                      src="/logo.jpg"
+                      src="/logo.png"
                       alt={`${COMPANY_INFO.name} logo`}
-                      className="relative object-cover rounded-xl group-hover:scale-105 transition-all duration-300 ring-2 ring-primary-500/20 group-hover:ring-primary-500/40"
+                      className="relative object-cover rounded-xl group-hover:scale-105 transition-all duration-300 group-hover:drop-shadow-md"
                       loading="lazy"
                       animate={{
                         width: isScrolled ? '48px' : '56px',

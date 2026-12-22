@@ -34,7 +34,7 @@ export const organizationNode = {
   url: SEO_CONFIG.siteUrl,
   logo: {
     '@type': 'ImageObject',
-    url: `${SEO_CONFIG.siteUrl}/logo.jpg`,
+    url: `${SEO_CONFIG.siteUrl}/logo.png`,
   },
   image: SEO_CONFIG.defaultOgImage,
   description: SEO_CONFIG.brandDescription,

@@ -81,6 +81,12 @@ Slugs must match `src/data/products.js` exactly.
 | First Choice Flat Japanese Noodles | `first-choice-flat-japanese-noodles` | Wheat-based Noodles |
 | Long Life Pancit Canton | `long-life-pancit-canton` | Wheat-based Noodles |
 
+## Logo and badges (owner, 2026-12-22)
+
+- The company logo is the blue "NS" mark, `public/logo.png`. Do not use the old
+  red and gold version.
+- "Top Seller" badges are confirmed by the owner and stay.
+
 ## Verified product differentiators
 
 These are the defensible, repo-sourced claims — the raw material for content.

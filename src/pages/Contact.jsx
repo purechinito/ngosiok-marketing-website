@@ -14,7 +14,7 @@ export const Contact = () => {
     "@id": `${SEO_CONFIG.siteUrl}/#cebu-office`,
     "name": "Ngosiok Marketing (Super Q) — Cebu City Office",
     "parentOrganization": orgRef,
-    "image": `${SEO_CONFIG.siteUrl}/logo.jpg`,
+    "image": `${SEO_CONFIG.siteUrl}/logo.png`,
     "description": SEO_CONFIG.brandDescription,
     "address": {
       "@type": "PostalAddress",
