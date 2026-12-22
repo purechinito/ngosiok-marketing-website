@@ -81,6 +81,11 @@ Slugs must match `src/data/products.js` exactly.
 | First Choice Flat Japanese Noodles | `first-choice-flat-japanese-noodles` | Wheat-based Noodles |
 | Long Life Pancit Canton | `long-life-pancit-canton` | Wheat-based Noodles |
 
+## Purpose (owner, 2026-12-22)
+
+The "why" is the Hokkien saying 一人一半，感情不散: share food and the bond
+stays. Noodles on the table bring people together. Keep it short and plain.
+
 ## Logo and badges (owner, 2026-12-22)
 
 - The company logo is the blue "NS" mark, `public/logo.png`. Do not use the old
