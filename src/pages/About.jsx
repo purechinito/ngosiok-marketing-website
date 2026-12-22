@@ -154,13 +154,13 @@ export const About = () => {
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <p>
                   <span className="text-5xl font-heading font-bold text-primary-600 float-left mr-3 mt-1 leading-none">N</span>
-                  gosiok Marketing traces its humble beginnings to the early 20th century when the father of Lucio Ngosiok opened the business of making Chinese noodles in the coastal town of Fujian, China. Unfortunately, he did not live long enough to pass on the business to the next generation as the orphaned children were aged five and three.
+                  gosiok Marketing traces its humble beginnings to the early 20th century when the father of Lucio Ngosiok opened the business of making Chinese noodles in the coastal town of Fujian, China. Unfortunately, he did not live long enough to pass on the business to the next generation.
                 </p>
               </motion.div>
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-100px" }} className="bg-gray-50 border-l-4 border-primary-500 p-6 md:p-8 rounded-r-2xl shadow-sm">
                 <p>
-                  With the desire to continue his father's business, <strong>Lucio Ngosiok</strong> (known to his friends and peers only as Ngo Siok and the founder of the present enterprise) learned the rudiments of noodle making to start this business in Cebu City, Philippines, during World War II in 1943. With a pair of hands and simple implements, he produced noodles from rice to cater to a few but growing market. This heralded the start of the noodle industry in Cebu.
+                  With the dream to continue his father's business, <strong>Lucio Ngosiok</strong> learned the rudiments of noodle making to start this business in Cebu City, Philippines, during World War II in 1943. With a pair of hands and simple implements, he produced noodles from rice to cater to a few but growing market. This heralded the start of the noodle industry in Cebu.
                 </p>
               </motion.div>
 
@@ -172,13 +172,7 @@ export const About = () => {
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <p>
-                  With the passing of the patriarch in 1973, two descendants of Ngo Siok assumed the management of the business. Their able leadership has steered the business to its present innovativeness and stature.
-                </p>
-              </motion.div>
-
-              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-100px" }} className="bg-gradient-to-br from-primary-50 to-white border border-primary-100 p-6 md:p-8 rounded-2xl shadow-sm">
-                <p>
-                  In mid-1970's, <strong>Ngosiok Marketing</strong> was established to represent four affiliated companies producing different types of noodles. Two companies are producing the wheat-based Chinese noodles under the brand names <em>First Choice</em> and <em>Long Life</em>. Two other separate facilities manufacture the cornstarch-based noodles under the brand names <span className="text-yellow-700 font-bold">Eagle VSP</span> and <span className="text-yellow-700 font-bold">Super Q</span>.
+                  With the passing of the patriarch in 1973, two descendants of Ngo Siok assumed the management of the business. Their able leadership has steered the business through constant innovativeness to the present.
                 </p>
               </motion.div>
             </div>
