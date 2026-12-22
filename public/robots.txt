@@ -1,4 +1,4 @@
-# robots.txt for Ngosiok Marketing (superq.ph)
+# robots.txt for Ngosiok Marketing (ngosiokmarketing.com)
 # All crawlers may access all content, including AI search and answer engines.
 
 User-agent: *
@@ -36,4 +36,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://www.superq.ph/sitemap.xml
+Sitemap: https://www.ngosiokmarketing.com/sitemap.xml

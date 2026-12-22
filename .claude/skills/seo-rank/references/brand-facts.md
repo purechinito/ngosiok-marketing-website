@@ -26,7 +26,7 @@ in `src/data/products.js`, it is unverified — ask before publishing it.**
 | Phone | +63 (32) 2613233 to 2613235 | `src/utils/constants.js` |
 | Fax | +63 (32) 2613577 to 2613578 | `src/utils/constants.js` |
 | Mobile | +63 917 322 3234 | `src/utils/constants.js` |
-| Site | https://www.superq.ph | `src/utils/constants.js` |
+| Site | https://www.ngosiokmarketing.com | `src/utils/constants.js` |
 
 ## The 1943 vs 1945 distinction — get this right
 
@@ -84,7 +84,8 @@ Slugs must match `src/data/products.js` exactly.
 ## Purpose (owner, 2026-12-22)
 
 The "why" is the Hokkien saying 一人一半，感情不散: share food and the bond
-stays. Noodles on the table bring people together. Keep it short and plain.
+stays. People look for our noodles when they
+come together to eat, and that is why we make them. Keep it short and plain.
 
 ## Logo and badges (owner, 2026-12-22)
 
@@ -228,7 +229,15 @@ give another product rich results, get its SRP confirmed and add `srp`.
 
 ## Owner-confirmed, 2026-10-16 (later)
 
-- **HACCP: confirmed.** "We are HACCP certified." Published as "Ngosiok Marketing
+- **HACCP and GMP: confirmed by certificate photos the owner sent on 2026-12-22.**
+  Issued by TÜV SÜD PSB Philippines Inc. to **Citifood Industries (Cornstarch
+  Based Division)**, Brgy. Cansojong, Talisay City. Scope: **manufacture of
+  bihon/palabok (cornstarch-based noodles) only**. Both valid 2025-08-23 to
+  **2028-08-22**. HACCP no. 100 01 0059 TPH; GMP no. 08/3000 220. Never extend
+  either claim to pancit canton, misua or the whole company. Say "GMP", not
+  "cGMP". Citifood Industries is the family's own factory company
+  ("Citifood is ours", owner, 2026-12-22), so the site may name it. This replaces the HACCP and GMP notes below.
+- **HACCP (older note): confirmed.** "We are HACCP certified." Published as "Ngosiok Marketing
   is HACCP-certified" (wholesale FAQ, buyer's guide, Organization
   `hasCertification`, llms.txt). On 2026-12-22 the owner asked to show TÜV on the
   homepage, so it is named as TÜV SÜD, the certifier on the packaging artwork.
@@ -239,8 +248,8 @@ give another product rich results, get its SRP confirmed and add `srp`.
   part of the world"). Published as "in many countries abroad, including the
   United States, Canada and Australia", the three backed by retailer listings
   anyone can check. Do not publish "every part of the world" as a bare claim.
-- **GMP: NOT current.** The owner has not renewed it. The homepage "GMP
-  Certified" badge was removed on 2026-10-16. Never claim GMP. (The GMP mark
+- **GMP (older note, replaced 2026-12-22): NOT current.** The owner had not renewed it. The homepage "GMP
+  Certified" badge was removed on 2026-10-16. (The GMP mark
   printed on older pancit canton packs is the owner's packaging, not a site claim.)
 - **FDA: owner believes current** ("I think yes"), not confirmed. The existing
   homepage badge stays; do not add new FDA claims until the owner confirms.

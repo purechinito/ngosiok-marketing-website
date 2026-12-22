@@ -10,7 +10,7 @@
 import fs from 'node:fs';
 
 const KEY = '5ba4a5fa0e713b26c7846767798cf5b1';
-const HOST = 'www.superq.ph';
+const HOST = 'www.ngosiokmarketing.com';
 
 const sitemap = fs.readFileSync(new URL('../public/sitemap.xml', import.meta.url), 'utf8');
 const urlList = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());

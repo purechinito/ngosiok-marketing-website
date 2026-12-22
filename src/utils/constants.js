@@ -51,10 +51,10 @@ export const SEO_CONFIG = {
   brandDescription:
     "Ngosiok Marketing makes Super Q Golden Bihon and Filipino noodles in Cebu, Philippines, since 1945.",
   titleTemplate: "%s | Ngosiok Marketing",
-    siteUrl: "https://www.superq.ph",
+    siteUrl: "https://www.ngosiokmarketing.com",
   defaultDescription:
     "Ngosiok Marketing has made bihon, pancit canton and other Filipino noodles in Cebu since 1945. See our noodles, recipes and where to buy them.",
-    defaultOgImage: "https://www.superq.ph/og-default.jpg",
+    defaultOgImage: "https://www.ngosiokmarketing.com/og-default.jpg",
   twitterHandle: "@ngosiokmarketing",
   fbAppId: "",
 };
