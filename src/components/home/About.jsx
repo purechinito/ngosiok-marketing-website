@@ -225,9 +225,19 @@ export const About = () => {
             <div className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3 font-heading">
               Our Certifications
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center gap-3 bg-white text-gray-900 pl-2 pr-4 py-2 rounded-lg border border-gray-200 shadow-sm text-sm font-semibold">
+                <img
+                  src="/images/certifications/tuv-sud-haccp.png"
+                  alt="TÜV SÜD HACCP certification mark"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  className="w-14 h-14 object-contain"
+                />
+                <span>HACCP Certified by TÜV SÜD</span>
+              </div>
               {[
-                'HACCP Certified',
                 'Halal (IDCP) on selected products',
                 'FDA Approved'
               ].map((cert, index) => (

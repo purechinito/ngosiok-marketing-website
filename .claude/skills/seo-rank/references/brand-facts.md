@@ -219,8 +219,8 @@ give another product rich results, get its SRP confirmed and add `srp`.
 
 - **HACCP: confirmed.** "We are HACCP certified." Published as "Ngosiok Marketing
   is HACCP-certified" (wholesale FAQ, buyer's guide, Organization
-  `hasCertification`, llms.txt). The certifier (TÜV SÜD on the logo) is not
-  separately confirmed, so it is not named.
+  `hasCertification`, llms.txt). On 2026-12-22 the owner asked to show TÜV on the
+  homepage, so it is named as TÜV SÜD, the certifier on the packaging artwork.
 - **Halal: NOT brand-wide.** "Not all halal." Never claim Super Q or Ngosiok is
   halal. The only published line is that not every product is halal and buyers
   should confirm per product with sales.
