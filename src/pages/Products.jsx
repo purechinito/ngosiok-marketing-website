@@ -90,7 +90,7 @@ export const Products = () => {
               Our Collection
             </div>
             <h1 className="text-5xl md:text-6xl font-bold font-heading text-white mb-6 drop-shadow-lg">
-              Premium Quality <span className="text-primary-400">Noodles</span>
+              Our <span className="text-primary-400">Noodles</span>
             </h1>
             <p className="text-xl text-white/90 font-medium max-w-2xl mx-auto drop-shadow-md">
               Discover our range of traditional and innovative noodle products,

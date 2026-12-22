@@ -128,11 +128,11 @@ export const Features = () => {
                 <ul className="space-y-3 mb-10">
                   <li className="flex items-center text-white/90">
                     <CheckCircle2 className="w-5 h-5 mr-3 text-secondary-400" />
-                    <span className="font-medium">Premium ingredients tailored for Filipino taste</span>
+                    <span className="font-medium">Made for Filipino taste</span>
                   </li>
                   <li className="flex items-center text-white/90">
                     <CheckCircle2 className="w-5 h-5 mr-3 text-secondary-400" />
-                    <span className="font-medium">Trusted by households for generations</span>
+                    <span className="font-medium">Made in Cebu since 1945</span>
                   </li>
                 </ul>
 

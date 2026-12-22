@@ -11,7 +11,7 @@ export const products = [
     srp: { price: 50, currency: 'PHP', size: '500 g' },
     // Owner-confirmed 2026-10-10: one 500 g pack feeds a minimum of 5 people.
     servings: { packSize: '500 g', minPeople: 5 },
-    description: `This is a cornstarch-based noodle that has fine strands, natural yellow colour (from cornstarch), and rectangular, hard and compact shape. The compactness of our bihon allows for considerable yield.\n\nThe cooked product is soft, smooth, and bouncy while retaining its distinct bites. It is easy to cook that even a neophyte should have no problem cooking a delicious food for all to enjoy!\n\nOur bihon is made through the proprietary process that we developed, minimizing unwanted foreign matters due to human intervention and sun drying. The production in a controlled environment has allowed us to bring our products to a higher standard of quality unsurpassed by our competitors, thus, our bihon is the benchmark by which other bihon are compared to.\n\nSuper Q Golden Bihon is our premium brand that is sold locally and internationally. We accept private label packing with certain quantity of orders. We also cater to the budget conscious consumers in the Visayas and Mindanao regions through our secondary brand called Golden Q Bihon.`,
+    description: `This is a cornstarch-based noodle that has fine strands, natural yellow colour (from cornstarch), and rectangular, hard and compact shape. The compactness of our bihon allows for considerable yield.\n\nThe cooked product is soft, smooth, and bouncy while retaining its distinct bites. It is easy to cook that even a neophyte should have no problem cooking a delicious food for all to enjoy!\n\nOur bihon is made through the proprietary process that we developed, minimizing unwanted foreign matters due to human intervention and sun drying. We make it in a controlled environment, and we keep improving the process so each pack is clean and consistent.\n\nSuper Q Golden Bihon is our main bihon brand and is sold locally and internationally. We accept private label packing with certain quantity of orders. We also cater to the budget conscious consumers in the Visayas and Mindanao regions through our secondary brand called Golden Q Bihon.`,
     features: [
       'Natural yellow color',
       'Fine strands',
@@ -48,7 +48,7 @@ export const products = [
       'Enriched with eggs',
       'Rich flavor',
       'Golden color',
-      'Premium quality',
+      'Made with care',
     ],
     image: '/images/products/ngosiok (4).jpg',
     additionalImages: [
@@ -100,9 +100,9 @@ export const products = [
     seoTitle: 'Super Q Sotanghon: Glass Noodles',
     metaDescription: 'Translucent sotanghon glass noodles that stay intact instead of turning mushy. Made by Super Q in Cebu for soups, lumpia fillings and stir-fries.',
     category: 'Vermicelli Noodles',
-    description: `Super Q Sotanghon, also known as glass noodles, is a delicate and versatile noodle appreciated for its translucent appearance and smooth, slippery texture when cooked. These fine strands are carefully processed to ensure they remain intact and do not easily become mushy during cooking.\n\nHighly versatile, Sotanghon is a favorite ingredient in many Southeast Asian cuisines. Whether used in hearty chicken soups, spring roll fillings, or stir-fried alongside fresh vegetables and savory meats, it imparts a light yet satisfying element to any dish. Its neutral flavor profile makes it an excellent canvas, easily absorbing the rich essences of the ingredients it is cooked with.\n\nOur Sotanghon is produced with a steadfast commitment to quality and hygiene, ensuring that you receive a clean, consistent, and superior product. From comforting home-cooked meals to professional culinary creations, Super Q Sotanghon provides a premium noodle experience you can always rely on.`,
+    description: `Super Q Sotanghon, also known as glass noodles, is a delicate and versatile noodle appreciated for its translucent appearance and smooth, slippery texture when cooked. These fine strands are carefully processed to ensure they remain intact and do not easily become mushy during cooking.\n\nHighly versatile, Sotanghon is a favorite ingredient in many Southeast Asian cuisines. Whether used in hearty chicken soups, spring roll fillings, or stir-fried alongside fresh vegetables and savory meats, it imparts a light yet satisfying element to any dish. Its neutral flavor profile makes it an excellent canvas, easily absorbing the rich essences of the ingredients it is cooked with.\n\nOur Sotanghon is produced with a steadfast commitment to quality and hygiene, so that you receive a clean and consistent product. From comforting home-cooked meals to professional culinary creations, Super Q Sotanghon is made to be a noodle you can rely on.`,
     features: [
-      'Premium quality',
+      'Made with care',
       'Consistent texture',
       'Easy to cook',
       'Traditional Filipino favorite',
@@ -130,7 +130,7 @@ export const products = [
       'Authentic Chinese noodles',
       'Steamed process',
       'Versatile cooking',
-      'Premium wheat base',
+      'Wheat flour base',
     ],
     image: '/images/products/newproducts/misua1.jpg',
     additionalImages: [
@@ -154,7 +154,7 @@ export const products = [
       'Authentic Chinese noodles',
       'Fine strands',
       'Versatile cooking',
-      'Premium wheat base',
+      'Wheat flour base',
     ],
     image: '/images/products/ngosiok (3).jpg',
     additionalImages: [
@@ -176,7 +176,7 @@ export const products = [
     features: [
       'Fresh egg noodles',
       'Rich texture',
-      'Perfect for soups',
+      'Good for soups',
       'Absorbs flavor',
     ],
     image: '/images/products/ngosiok (6).jpg',
@@ -233,7 +233,7 @@ export const products = [
     description: `This is a wheat-based noodle. It is puffed up by deep frying the cooked noodles.\n\nWe produce this type of noodles for the local market only. We also accept private label packing with certain quantity of orders.`,
     features: [
       'Stir-fry ready',
-      'Premium quality',
+      'Made with care',
       'Firm texture',
       'Celebration favorite',
     ],

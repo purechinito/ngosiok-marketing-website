@@ -5,7 +5,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <!-- Homepage -->
 <url>
 <loc>https://www.superq.ph/</loc>
-<lastmod>2025-11-14</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1.0</priority>
 <image:image>
@@ -25,7 +25,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <!-- Products Page -->
 <url>
 <loc>https://www.superq.ph/products</loc>
-<lastmod>2025-11-14</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
@@ -61,7 +61,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <!-- Buyer's guide: best bihon brand -->
 <url>
 <loc>https://www.superq.ph/best-bihon-brand-philippines</loc>
-<lastmod>2026-10-16</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.9</priority>
 <image:image>
@@ -197,7 +197,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <!-- Product: super-q-golden-bihon -->
 <url>
 <loc>https://www.superq.ph/products/super-q-golden-bihon</loc>
-<lastmod>2026-07-18</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
@@ -221,7 +221,7 @@ xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <!-- Product: super-q-sotanghon -->
 <url>
 <loc>https://www.superq.ph/products/super-q-sotanghon</loc>
-<lastmod>2026-07-18</lastmod>
+<lastmod>2026-12-22</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>

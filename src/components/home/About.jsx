@@ -17,15 +17,14 @@ export const About = () => {
   ];
 
   const stats = [
-    { icon: Award, value: 82, suffix: '+', label: 'Years', gradient: 'from-primary-500 to-primary-600', iconBg: 'bg-gradient-to-br from-primary-500 to-primary-600' },
-    { icon: Globe, value: 5, suffix: '+', label: 'Continents', gradient: 'from-secondary-500 to-secondary-600', iconBg: 'bg-gradient-to-br from-secondary-500 to-secondary-600' },
+    { icon: Award, value: 80, suffix: '+', label: 'Years', gradient: 'from-primary-500 to-primary-600', iconBg: 'bg-gradient-to-br from-primary-500 to-primary-600' },
+    { icon: Globe, textValue: 'Exported', suffix: '', label: 'To Many Countries', gradient: 'from-secondary-500 to-secondary-600', iconBg: 'bg-gradient-to-br from-secondary-500 to-secondary-600' },
     { icon: MapPin, textValue: 'Nationwide', suffix: '', label: 'Presence', gradient: 'from-tertiary-500 to-tertiary-600', iconBg: 'bg-gradient-to-br from-tertiary-500 to-tertiary-600' },
     { icon: TrendingUp, value: 4, suffix: '', label: 'Brands', gradient: 'from-primary-400 to-secondary-500', iconBg: 'bg-gradient-to-br from-primary-400 to-secondary-500' },
   ];
 
   const currentYear = new Date().getFullYear();
   const foundedYear = parseInt(COMPANY_INFO.foundedYear);
-  const totalYears = currentYear - foundedYear;
 
   return (
     <Section className="bg-gradient-to-br from-gray-50 via-white to-gray-50 relative overflow-hidden">
@@ -89,7 +88,7 @@ export const About = () => {
                     </motion.div>
                   </div>
                   <div className="text-xs text-center mt-2 font-bold text-primary-700 tracking-wide uppercase">
-                    {totalYears}+ Years of Excellence
+                    80+ Years of Noodle Making
                   </div>
                 </div>
               </motion.div>
@@ -165,9 +164,9 @@ export const About = () => {
             viewport={{ once: true }}
             className="text-4xl md:text-5xl lg:text-6xl font-bold font-heading mb-6 leading-tight text-gray-900"
           >
-            Leading the Way in<br />
+            Always<br />
             <span className="text-primary-600">
-              Quality Noodles
+              Enhancing Quality
             </span>
           </motion.h2>
 
@@ -179,9 +178,9 @@ export const About = () => {
             viewport={{ once: true }}
             className="text-lg text-gray-700 mb-6 leading-relaxed font-medium"
           >
-            A pioneer in the Philippine noodle industry, Ngosiok Marketing constantly innovates to improve
-            quality and efficiency. By automating production, we've eliminated contamination risks from
-            traditional sun-drying and set new standards with our premium bihon.
+            We have been making noodles in Cebu since 1945, and we are always enhancing their quality.
+            We automate our production and make our bihon in a controlled environment instead of drying it
+            under the sun, so every pack is as clean and consistent as we can make it.
           </motion.p>
 
           <motion.div
@@ -226,9 +225,19 @@ export const About = () => {
             <div className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3 font-heading">
               Our Certifications
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <div className="inline-flex items-center gap-3 bg-white text-gray-900 pl-2 pr-4 py-2 rounded-lg border border-gray-200 shadow-sm text-sm font-semibold">
+                <img
+                  src="/images/certifications/tuv-sud-haccp.png"
+                  alt="TÜV SÜD HACCP certification mark"
+                  width="56"
+                  height="56"
+                  loading="lazy"
+                  className="w-14 h-14 object-contain"
+                />
+                <span>HACCP Certified by TÜV SÜD</span>
+              </div>
               {[
-                'HACCP Certified',
                 'Halal (IDCP) on selected products',
                 'FDA Approved'
               ].map((cert, index) => (

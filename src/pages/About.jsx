@@ -119,7 +119,7 @@ export const About = () => {
                 About <span className="text-primary-400">Ngosiok Marketing</span>
               </h1>
               <p className="text-xl md:text-2xl text-white/90 leading-relaxed font-medium max-w-2xl mx-auto drop-shadow-md">
-                A legacy of quality, innovation, and trust spanning over 80 years of noodle making excellence.
+                More than 80 years of making noodles, and still working to make them better.
               </p>
             </motion.div>
           </div>
@@ -172,7 +172,7 @@ export const About = () => {
           <div className="max-w-7xl mx-auto px-4">
             <div className="text-center mb-16">
               <h2 className="text-4xl font-bold font-heading text-gray-900 mb-4">Our Heritage</h2>
-              <p className="text-lg text-gray-600">The journey from humble beginnings to industry leadership</p>
+              <p className="text-lg text-gray-600">From humble beginnings to today</p>
             </div>
 
             {/* Responsive Timeline Container */}
