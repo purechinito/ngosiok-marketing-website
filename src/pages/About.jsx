@@ -162,11 +162,12 @@ export const About = () => {
                 <p lang="zh" className="text-2xl md:text-4xl font-bold text-gray-900 leading-snug mb-2">
                   一人一半，感情不散
                 </p>
-                <p className="text-lg md:text-xl font-heading font-semibold text-gray-900 mb-4">
+                <p className="text-lg md:text-xl font-heading font-semibold text-gray-900 mb-1">
                   Half for you, half for me, and we stay close.
                 </p>
+                <p className="text-sm text-gray-500 mb-4">A Hokkien saying</p>
                 <p>
-                  This is a Hokkien saying from Fujian, where our story began. It is why we make noodles: to bring people together at the table.
+                  People look for our noodles when they come together to eat. That is why we make them.
                 </p>
               </motion.div>
             </div>

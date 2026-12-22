@@ -84,7 +84,8 @@ Slugs must match `src/data/products.js` exactly.
 ## Purpose (owner, 2026-12-22)
 
 The "why" is the Hokkien saying 一人一半，感情不散: share food and the bond
-stays. Noodles on the table bring people together. Keep it short and plain.
+stays. People look for our noodles when they
+come together to eat, and that is why we make them. Keep it short and plain.
 
 ## Logo and badges (owner, 2026-12-22)
 
