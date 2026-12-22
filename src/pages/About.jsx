@@ -146,33 +146,27 @@ export const About = () => {
           <div className="max-w-4xl mx-auto px-4 relative z-10">
             <div className="text-center mb-16">
               <span className="text-primary-600 font-bold tracking-wider uppercase text-sm mb-2 block">Our Story</span>
-              <h2 className="text-4xl md:text-5xl font-bold font-heading text-gray-900 mb-6">Tracing Our Humble Beginnings</h2>
+              <h2 className="text-4xl md:text-5xl font-bold font-heading text-gray-900 mb-6">A Father’s Dream, Carried On</h2>
               <div className="w-24 h-1 bg-gradient-to-r from-primary-400 to-yellow-500 mx-auto rounded-full"></div>
             </div>
 
             <div className="space-y-10 text-lg md:text-xl text-gray-700 leading-relaxed font-medium">
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <p>
-                  <span className="text-5xl font-heading font-bold text-primary-600 float-left mr-3 mt-1 leading-none">N</span>
-                  gosiok Marketing traces its humble beginnings to the early 20th century when the father of Lucio Ngosiok opened the business of making Chinese noodles in the coastal town of Fujian, China. Unfortunately, he did not live long enough to pass on the business to the next generation.
-                </p>
-              </motion.div>
-
-              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-100px" }} className="bg-gray-50 border-l-4 border-primary-500 p-6 md:p-8 rounded-r-2xl shadow-sm">
-                <p>
-                  With the dream to continue his father's business, <strong>Lucio Ngosiok</strong> learned the rudiments of noodle making to start this business in Cebu City, Philippines, during World War II in 1943. With a pair of hands and simple implements, he produced noodles from rice to cater to a few but growing market. This heralded the start of the noodle industry in Cebu.
+                  In the early 1900s, a father in Fujian, China made noodles for a living. He passed away before he could hand the business down to his children. But his son, <strong>Lucio Ngosiok</strong>, kept the dream alive. In 1943, in the middle of World War II, Lucio learned to make noodles and started in Cebu City with his own two hands and a few simple tools. The war forced him to move from place to place. When it ended, he came back to Cebu and started again.
                 </p>
               </motion.div>
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
                 <p>
-                  The lingering menace of war forced the business to move from place to place. For a short time, the business was established in Bato, Leyte. After the war, the patriarch re-established the business in Cebu.
+                  Those hard years still shape how we work. Making noodles by hand taught us to care about every strand. Starting over taught us to never stop improving. When Lucio passed away in 1973, his family carried on his work, always finding better and cleaner ways to make noodles. That is the quality you taste in <strong>Super Q</strong> today, and it is how we earned the trust of Filipino families: one meal at a time, for more than 80 years.
                 </p>
               </motion.div>
 
-              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-                <p>
-                  With the passing of the patriarch in 1973, two descendants of Ngo Siok assumed the management of the business. Their able leadership has steered the business through constant innovativeness to the present.
+              <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-gray-50 border-l-4 border-primary-500 p-6 md:p-8 rounded-r-2xl shadow-sm">
+                <h3 className="text-primary-600 font-bold tracking-wider uppercase text-sm mb-3">Why we do it</h3>
+                <p className="text-xl md:text-2xl font-heading font-semibold text-gray-900 leading-snug">
+                  We make noodles that bring families to the table, so what one generation builds with love is never lost to the next.
                 </p>
               </motion.div>
             </div>

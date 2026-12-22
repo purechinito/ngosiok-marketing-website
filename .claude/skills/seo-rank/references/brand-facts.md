@@ -26,6 +26,7 @@ Both years are correct for **different events**. Do not use them interchangeably
 
 - **Early 1900s** — Lucio Ngosiok's father makes Chinese noodles in Fujian, China.
   He dies while his children are aged five and three; the business does not pass on.
+  (Owner, 2026-12-22: do not publish the children's ages.)
 - **1943** — Lucio Ngosiok ("Ngo Siok") starts noodle making in Cebu City during
   World War II, producing rice noodles by hand. This *heralded the start of the
   noodle industry in Cebu*.
@@ -53,7 +54,8 @@ Additional brands in use:
 - **Golden Q Bihon** — secondary/budget brand for Visayas and Mindanao.
 - **Q1** — misua line.
 
-Source: `src/pages/About.jsx`, `src/data/products.js`.
+Source: `src/data/products.js`, and the About page copy before 2026-12-22, when
+the owner removed the four-companies paragraph from the public story.
 
 ## Product catalog (canonical list)
 
