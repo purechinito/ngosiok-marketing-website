@@ -159,14 +159,8 @@ export const About = () => {
 
               <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="bg-gray-50 border-l-4 border-primary-500 p-6 md:p-8 rounded-r-2xl shadow-sm">
                 <h3 className="text-primary-600 font-bold tracking-wider uppercase text-sm mb-3">Why we do it</h3>
-                <p lang="zh" className="text-2xl md:text-4xl font-bold text-gray-900 leading-snug mb-2">
-                  一人一半，感情不散
-                </p>
-                <p className="text-lg md:text-xl font-heading font-semibold text-gray-900 mb-4">
-                  Half for you, half for me, and we stay close.
-                </p>
-                <p>
-                  This is a Hokkien saying from Fujian, where our story began. It is why we make noodles: to bring people together at the table.
+                <p className="text-xl md:text-2xl font-heading font-semibold text-gray-900 leading-snug">
+                  People still look for our noodles. We keep making them, so what one generation builds with love is never lost to the next.
                 </p>
               </motion.div>
             </div>
